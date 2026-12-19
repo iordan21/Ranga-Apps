@@ -11,11 +11,11 @@ args --ranga-emu
 args_tv --tela-cheia --escala=1.35
 app ranga-ytm
 nome Ranga YTM
-versao 1.5.0
-descricao O YouTube Music numa janela leve, com o controle: direcional anda, A toca, Triângulo pausa, LB e RB trocam de música, Quadrado busca com teclado na tela. Mini player sempre por cima: fechando a janela (ou Ctrl+M) a música segue só nele; e, jogando, a música nova num cartão discreto no canto. App não oficial (YouTube Music é marca do Google); você entra na sua própria conta. Não pula propaganda nem baixa música.
-zip https://github.com/iordan21/Ranga-YTM/releases/download/v1.5.0/ranga-ytm-1.5.0.zip
-sha256 48665d42c9fb5ee226893cd7203f857a03b77f61528bf7fbd5402c6fd5296c7d
-tamanho 1125275
+versao 1.6.0
+descricao O YouTube Music numa janela leve, com o controle: direcional anda, A toca, Triângulo pausa, LB e RB trocam de música, Quadrado busca com teclado na tela. Mini player sempre por cima: fechando a janela (ou Ctrl+M) a música segue só nele; e, jogando, a música nova num cartão discreto no canto. Mostra no Discord o que está tocando. App não oficial (YouTube Music é marca do Google); você entra na sua própria conta. Não pula propaganda nem baixa música.
+zip https://github.com/iordan21/Ranga-YTM/releases/download/v1.6.0/ranga-ytm-1.6.0.zip
+sha256 118f01112a8e2e48169291deaa65b3245c2ec492793b125ddddc96cda173a364
+tamanho 1152510
 exe RangaYTM.exe
 args --ranga-emu
 args_tv --tela-cheia --escala=1.35
